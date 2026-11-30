@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@workos/authkit-session':
-        specifier: ^0.9.1
-        version: 0.9.1(@workos-inc/node@8.13.0)(typescript@5.9.3)
+        specifier: ^0.9.2
+        version: 0.9.2(@workos-inc/node@8.13.0)(typescript@5.9.3)
       cookie:
         specifier: '>=0.7.0'
         version: 1.0.2
@@ -805,8 +805,8 @@ packages:
     resolution: {integrity: sha512-NgQKHpwh8AbT4KvAsW91Y+4f4jja2IvFPQ5atcy5NUxUMVRgXzRFEee3erawfXrTmiCVqJjd9PljHySKBXmHKQ==}
     engines: {node: '>=20.15.0'}
 
-  '@workos/authkit-session@0.9.1':
-    resolution: {integrity: sha512-kBAUC2/3aMDnPVmJjIG/DR5StG+U8NHNFp16KvJH+o7leS8fPFD4e7uINtuacYUk0N92EUrKf+po++rv0iu9Sg==}
+  '@workos/authkit-session@0.9.2':
+    resolution: {integrity: sha512-Yp/su0Q6oqrHKNYCgtnZakPjAXED/nf1CCbaRpH8PlbgKa9/CLTJ4lpWsPrFxj/aMW4XCJjafloWUmqibBt4uA==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       '@workos-inc/node': ^8.0.0 || ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0
@@ -2271,7 +2271,7 @@ snapshots:
     dependencies:
       eventemitter3: 5.0.4
 
-  '@workos/authkit-session@0.9.1(@workos-inc/node@8.13.0)(typescript@5.9.3)':
+  '@workos/authkit-session@0.9.2(@workos-inc/node@8.13.0)(typescript@5.9.3)':
     dependencies:
       '@workos-inc/node': 8.13.0
       iron-webcrypto: 2.0.0
