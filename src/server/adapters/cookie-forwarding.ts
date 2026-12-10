@@ -75,3 +75,15 @@ export function appendHeaderBag(headers: Headers, bag?: HeadersBag): void {
     for (const v of values) headers.append(key, v);
   }
 }
+
+/**
+ * Browsers apply `Set-Cookie` headers in order. They use the last header
+ * when the cookie name, domain, and path match.
+ */
+export function prependSetCookies(headers: Headers, bag?: HeadersBag): void {
+  if (!headers.has('Set-Cookie')) return appendHeaderBag(headers, bag);
+  const existing = headers.getSetCookie();
+  headers.delete('Set-Cookie');
+  appendHeaderBag(headers, bag);
+  for (const raw of existing) headers.append('Set-Cookie', raw);
+}
